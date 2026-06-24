@@ -24,8 +24,6 @@ The node can be embedded inside cargo boxes, shipping containers, or transportat
 
 ### PCB Layout
 
-![PCB Layout](images/pcb_layout.png)
-
 This custom PCB was designed in **KiCad 9.0** with optimized routing for:
 
 - Stable power delivery
@@ -36,8 +34,6 @@ This custom PCB was designed in **KiCad 9.0** with optimized routing for:
 ---
 
 ### Schematic Design
-
-![Schematic](images/schematic.png)
 
 The schematic integrates:
 
@@ -54,8 +50,6 @@ The schematic integrates:
 ### Cold Chain Monitoring for Vaccine Transportation
 
 One of the most important applications of this PCB is in **cold-chain logistics**, where temperature-sensitive products must be maintained under controlled conditions.
-
-![Cold Chain Monitoring](images/cold_chain_monitoring.png)
 
 Example use case:
 
@@ -81,8 +75,6 @@ This allows logistics operators to:
 ## Industrial Deployment Scenario
 
 ### Smart Cargo Monitoring System
-
-![Logistics Application](images/logistics_application.png)
 
 This PCB can be deployed in:
 
